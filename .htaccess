@@ -1,3 +1,16 @@
+# NOTE: .cpanel.yml never deploys this file. The SEO block below must be pasted at the top of the live
+# .htaccess by hand (cPanel > File Manager). Paste copy: Downloads/SEO-htaccess-paste/middleeaststructural.com.htaccess-top.txt
+# ==== SEO middleeaststructural.com: one address (https://www.middleeaststructural.com) - added 2026-12-14 ====
+# Plain http:// and the bare domain both go to https://www. in a single 301.
+# /.well-known/ is left alone so AutoSSL can still renew the certificate.
+RewriteEngine On
+RewriteCond %{REQUEST_URI} !^/\.well-known/
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} !^www\. [NC]
+RewriteCond %{HTTP_HOST} ^(?:www\.)?(.+)$ [NC]
+RewriteRule ^ https://www.%1%{REQUEST_URI} [R=301,L,NE]
+# ==== end SEO block ====
+
 RewriteEngine On
 DirectorySlash Off
 
