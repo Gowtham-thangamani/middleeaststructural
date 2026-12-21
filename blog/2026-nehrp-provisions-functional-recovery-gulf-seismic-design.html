@@ -421,15 +421,18 @@
 <h2>How strong is the earthquake risk in the UAE?</h2>
 <p>Strong local earthquakes are uncommon in the UAE, but the country is not free of shaking. The National Centre of Meteorology (NCM) records small tremors. One of magnitude 2.3 was detected south of Khor Fakkan on 4 November 2026, at a depth of 5km. The National reports that tremors linked to earthquakes elsewhere in the region, particularly Iran, are recorded more often. Distant events tend to arrive as slow motion, which short, stiff buildings hardly notice but tall, flexible ones can.</p>
 
-<h3>Worked example: why the one-second value often governs</h3>
-<p>This is a teaching example. A published engineering guide to the 2021 Dubai Building Code gives mapped values of S<sub>S</sub> = 0.51g for short periods and S<sub>1</sub> = 0.18g for one second, for Site Class B. Confirm both in the official code before use. Assume a Risk Category II building on Site Class D soil, using ASCE/SEI 7-16 tables.</p>
+<h3>Step by step: how a Dubai project reaches its seismic design category</h3>
+<p>The seismic design category decides how strict the detailing must be. This walk-through shows what the engineer looks up, where it is found and what decision follows. It gives no design values on purpose. Take every number from the official documents for your project.</p>
 <ol>
-    <li>By interpolation, the site factors are about F<sub>a</sub> = 1.39 and F<sub>v</sub> = 2.24.</li>
-    <li>Short period: S<sub>DS</sub> = 2/3 × 1.39 × 0.51 = about 0.47g. On this value alone the building is in Seismic Design Category C.</li>
-    <li>One second: S<sub>D1</sub> = 2/3 × 2.24 × 0.18 = about 0.27g. This is above the 0.20g limit, so the category becomes D.</li>
-    <li>The more severe result applies. Category D brings stricter detailing and tighter limits on structural systems.</li>
+    <li><strong>Fix the code edition.</strong> Start with the Dubai Building Code, Part F, and Administrative Resolution No. 37 of 2021. Confirm with the authority which edition of ASCE 7 applies. Decision: one edition for the whole design.</li>
+    <li><strong>Set the risk category.</strong> Use the building's purpose and occupancy with ASCE 7 Table 1.5-1, then read the seismic importance factor from Table 1.5-2, which Article 54 of the resolution refers to. Decision: whether the building is ordinary, high-occupancy or essential.</li>
+    <li><strong>Read the mapped ground motion.</strong> Article 54 of the resolution has a table with the peak ground acceleration, the short-period value (S<sub>S</sub>) and the one-second value (S<sub>1</sub>) for Dubai. Decision: record the values, the reference soil condition and the source page in the design basis report.</li>
+    <li><strong>Classify the soil.</strong> The site investigation gives the site class. A measured shear wave velocity profile is stronger evidence than an assumption. Decision: accept the class, or pay for better testing.</li>
+    <li><strong>Adjust for the soil.</strong> ASCE 7 Tables 11.4-1 and 11.4-2 give the site factors for short and long periods. Softer soil usually raises the long-period value more. Decision: calculate the two design values, and check whether the code asks for a site-specific study.</li>
+    <li><strong>Find the category twice.</strong> ASCE 7 Table 11.6-1 uses the short-period value and Table 11.6-2 uses the one-second value. In general the more severe result applies. Decision: this category becomes the basis for the frame.</li>
+    <li><strong>Choose the structural system.</strong> ASCE 7 Table 12.2-1 shows which walls and frames are allowed in that category, and to what height. Decision: keep the concept, or change it before the drawings go further.</li>
 </ol>
-<p>The result depends heavily on the soil class. A measured shear wave velocity profile can change the category, the reinforcement and the cost. A good site investigation is often money well spent.</p>
+<p>Step 6 is where many early estimates go wrong. A designer checks the short-period value, sees a moderate category and moves on. On softer ground the one-second value can lead to a higher category, with stricter detailing and tighter limits on structural systems. That is why a good site investigation is often money well spent.</p>
 
 <h2>What would functional recovery change in a Gulf building?</h2>
 <p>For many Gulf buildings, the more likely problem in a moderate event is closure, not collapse. The parts that stop a building from working are often not structural at all.</p>
@@ -506,7 +509,6 @@
     <li><a href="https://www.seaoc.org/news/advances-in-design-for-improved-seismic-performance" target="_blank" rel="noopener">Structural Engineers Association of California: Advances in design for improved seismic performance</a></li>
     <li><a href="https://s3da-design.com/2026-nehrp-seismic-provisions-asce-7-28/" target="_blank" rel="noopener">S3DA Design: 2026 NEHRP seismic provisions, what feeds ASCE 7-28 (20 November 2026)</a></li>
     <li><a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2021/Administrative%20Resolution%20No.%20(37)%20of%202021%20Amending%20the%20Bylaw%20Concerning.html" target="_blank" rel="noopener">Government of Dubai: Administrative Resolution No. (37) of 2021 on building requirements and specifications</a></li>
-    <li><a href="https://integradxb.com/understanding-the-dubai-building-code-dbc-for-structural-engineers-complete-2026-compliance-guide/" target="_blank" rel="noopener">Integra: Understanding the Dubai Building Code for structural engineers (secondary source for mapped values)</a></li>
     <li><a href="https://www.zawya.com/en/economy/gcc/oman-to-enforce-unified-building-code-by-2030-397773" target="_blank" rel="noopener">Zawya (Muscat Daily): Oman to enforce unified building code by 2030</a></li>
     <li><a href="https://www.omanobserver.om/article/1177702/oman/housing-ministry-unveils-unified-building-code" target="_blank" rel="noopener">Oman Observer: Housing ministry unveils unified building code (6 October 2025)</a></li>
     <li><a href="https://www.thenationalnews.com/news/uae/2026/11/04/earthquake-recorded-off-fujairah-coast-as-uae-monitors-seismic-activity/" target="_blank" rel="noopener">The National: Earthquake recorded off Fujairah coast (4 November 2026)</a></li>
